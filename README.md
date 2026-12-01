@@ -123,7 +123,7 @@ A university-focused project centered on sports facility coordination, schedulin
 ## Most Used Programming Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohan-77&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages for Mohan-77" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohan-77&layout=compact&langs_count=5&card_width=500&hide_border=true&theme=transparent&title_color=60A5FA&text_color=CBD5E1&bg_color=0B1020" alt="Most-used programming languages for Mohan-77" width="500" />
 </p>
 
 ## GitHub Activity
